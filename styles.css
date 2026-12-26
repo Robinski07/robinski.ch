@@ -1,6 +1,6 @@
 body {
     background-image: url("images/background.gif");
-    font-family: "Smokum", serif;
+    font-family: "Audiowide", serif;
     font-weight: 400;
     font-style: normal;
 }
@@ -89,6 +89,8 @@ a:hover {
     color: white;
     border-style: solid;
     background-color: black;
+    padding-left: 10px;
+    padding-right: 10px;
 }
 
 .sidebar_right {
