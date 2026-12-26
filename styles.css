@@ -1,0 +1,107 @@
+body {
+    background-image: url("images/background.gif");
+    font-family: "Smokum", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #ff9100;
+}
+
+.title_logo {
+    height: 100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 50px;
+    margin: 50px 200px 0;
+}
+
+.sidebar_left {
+    width: 180px;
+}
+
+.nav-box, 
+.socials, 
+.blog-box,
+.status,
+.fox {
+    width: 180px;
+    text-align: left;
+    color: white;
+    border: 2px solid white;
+    background-color: black;
+    box-sizing: border-box;
+}
+
+.nav-box-title,
+.socials-title,
+.blog-box-title,
+.status-title,
+.fox-title {
+    padding: 0 8px;
+    color: white;
+}
+
+.nav-box ul,
+.socials ul,
+.blog-box ul,
+.status ul,
+.fox ul {
+    list-style: none;
+    padding-left: 10px;
+}
+
+.nav-box li::before,
+.socials li::before,
+.blog-box li::before,
+.status li::before {
+    content: ">> ";
+}
+
+.fox-image {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.fox ul {
+    margin: 0;
+    padding: 10px;
+}
+
+.content {
+    flex: 1;
+    text-align: center;
+    color: white;
+    border-style: solid;
+    background-color: black;
+}
+
+.sidebar_right {
+    width: 180px;
+}
+
+.footer_snowpile {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%; 
+    height: auto; 
+    opacity: 0.9;
+    image-rendering: pixelated;
+    image-rendering: -moz-crisp-edges;
+    image-rendering: crisp-edges;
+}
