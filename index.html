@@ -90,6 +90,34 @@
                     <p>Kitsuchi game coming soon</p>
                 </fieldset>
 
+                <fieldset class="casette">
+                    <legend class="casette-title">Casette</legend>
+                    <div class="casette-display">
+                        <img
+                            src="images/casette-still.png"
+                            data-animation-src="images/casette.gif"
+                            data-still-src="images/casette-still.png"
+                            alt="Casette"
+                            class="casette-image"
+                            id="casette-display"
+                        >
+                        <span class="casette-label">snowy_night.mp3</span>
+                    </div>
+                    <div class="casette-controls">
+                        <button class="casette-control-button" type="button" aria-label="Previous track">
+                            <img src="images/previous.webp" alt="">
+                        </button>
+                        <button class="casette-control-button" id="play-casette" type="button" aria-label="Play or stop cassette">
+                            <img src="images/play.webp" alt="">
+                        </button>
+                        <button class="casette-control-button" type="button" aria-label="Skip track">
+                            <img src="images/skip.webp" alt="">
+                        </button>
+                    </div>
+                    <audio id="casette-audio" src="media/snowy_night.mp3" preload="none"></audio>
+                </fieldset>
+
+
             </div>
         </main>
 
@@ -102,6 +130,27 @@
         <script>
             const contentSections = document.querySelectorAll("[data-content]");
             const navLinks = document.querySelectorAll(".nav-box [data-section]");
+            const casetteAudio = document.querySelector("#casette-audio");
+            const casetteImage = document.querySelector("#casette-display");
+            const stopCasetteAnimation = () => {
+                casetteImage.src = casetteImage.dataset.stillSrc;
+            };
+
+            casetteAudio.addEventListener("playing", () => {
+                casetteImage.src = casetteImage.dataset.animationSrc;
+            });
+            casetteAudio.addEventListener("pause", stopCasetteAnimation);
+            casetteAudio.addEventListener("waiting", stopCasetteAnimation);
+            casetteAudio.addEventListener("ended", stopCasetteAnimation);
+
+            document.querySelector("#play-casette").addEventListener("click", () => {
+                if (casetteAudio.paused) {
+                    casetteAudio.play();
+                } else {
+                    casetteAudio.pause();
+                    casetteAudio.currentTime = 0;
+                }
+            });
 
             navLinks.forEach((link) => {
                 link.addEventListener("click", (event) => {

@@ -43,7 +43,8 @@ a:hover {
 .blog-box,
 .status,
 .fox,
-.kitsuchi {
+.kitsuchi,
+.casette {
     width: 180px;
     text-align: left;
     color: white;
@@ -56,7 +57,9 @@ a:hover {
 .socials-title,
 .blog-box-title,
 .status-title,
-.fox-title {
+.fox-title,
+.kitsuchi-title,
+.casette-title {
     padding: 0 8px;
     color: white;
 }
@@ -65,7 +68,9 @@ a:hover {
 .socials ul,
 .blog-box ul,
 .status ul,
-.fox ul {
+.fox ul,
+.kitsuchi ul,
+.casette ul {
     list-style: none;
     padding-left: 10px;
 }
@@ -89,6 +94,50 @@ a:hover {
     display: block;
     width: 100%;
     height: auto;
+}
+
+.casette-image {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.casette-display {
+    position: relative;
+}
+
+.casette-label {
+    position: absolute;
+    top: 5%;
+    left: 10%;
+    display: flex;
+    width: 80%;
+    height: 12%;
+    align-items: center;
+    justify-content: center;
+    color: #111;
+    font: bold 10px/1 monospace;
+    white-space: nowrap;
+}
+
+.casette-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    margin: 6px auto;
+}
+
+.casette-control-button {
+    display: block;
+    padding: 2px;
+    cursor: pointer;
+}
+
+.casette-control-button img {
+    display: block;
+    width: 20px;
+    height: 20px;
 }
 
 .fox ul {
