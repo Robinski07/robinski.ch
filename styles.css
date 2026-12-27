@@ -70,6 +70,14 @@ a:hover {
     padding-left: 10px;
 }
 
+.latest-blog-posts {
+    overflow-wrap: anywhere;
+}
+
+.blog-feed-status:empty {
+    display: none;
+}
+
 .nav-box li::before,
 .socials li::before,
 .blog-box li::before,

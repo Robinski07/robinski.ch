@@ -6,6 +6,7 @@
         <link rel="icon" type="image/x-icon" href="images/icon.png" />
         <title>robinski.ch</title>
         <link rel="stylesheet" href="styles.css">
+        <script src="blog-feed.js" defer></script>
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Smokum&display=swap" rel="stylesheet">
@@ -74,12 +75,8 @@
             <div class="sidebar_right">
                 <fieldset class="blog-box">
                     <legend class="blog-box-title">Blog</legend>
-                    <ul>
-                        <li><a href="#post1">Post 1</a></li>
-                        <li><a href="#post2">Post 2</a></li>
-                        <li><a href="#post3">Post 3</a></li>
-                        <p>Blog coming soon</p>
-                    </ul>
+                    <p id="blog-feed-status" class="blog-feed-status" aria-live="polite">Loading latest posts...</p>
+                    <ul id="latest-blog-posts" class="latest-blog-posts"></ul>
                 </fieldset>
 
                 <fieldset class="status">
