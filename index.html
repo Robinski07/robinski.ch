@@ -162,7 +162,10 @@
             });
             casetteAudio.addEventListener("pause", stopCasetteAnimation);
             casetteAudio.addEventListener("waiting", stopCasetteAnimation);
-            casetteAudio.addEventListener("ended", stopCasetteAnimation);
+            casetteAudio.addEventListener("ended", () => {
+                stopCasetteAnimation();
+                playCasetteTrack(currentCasetteTrack + 1);
+            });
 
             document.querySelector("#play-casette").addEventListener("click", () => {
                 if (casetteAudio.paused) {
