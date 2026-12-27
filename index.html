@@ -192,7 +192,6 @@
                 const filename = casetteTracks[currentCasetteTrack];
                 casetteAudio.src = `media/music/${encodeURIComponent(filename)}`;
                 casetteLabel.textContent = filename;
-                casetteAudio.currentTime = 0;
                 startCasettePlayback();
             };
 
