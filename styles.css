@@ -33,6 +33,11 @@ a:hover {
     width: 180px;
 }
 
+.main-column {
+    flex: 1;
+    min-width: 0;
+}
+
 .nav-box, 
 .socials, 
 .blog-box,
@@ -84,13 +89,39 @@ a:hover {
 }
 
 .content {
-    flex: 1;
     text-align: center;
     color: white;
     border-style: solid;
     background-color: black;
     padding-left: 10px;
     padding-right: 10px;
+}
+
+.fox-jump-box {
+    width: 100%;
+    margin: 24px 0 0;
+    padding: 6px 10px 10px;
+    color: white;
+    border: 2px solid white;
+    background-color: black;
+    box-sizing: border-box;
+}
+
+.fox-jump-title {
+    padding: 0 8px;
+}
+
+.fox-jump-instructions {
+    margin: 0 0 8px;
+    text-align: center;
+}
+
+.fox-jump-box iframe {
+    display: block;
+    width: 100%;
+    height: 180px;
+    border: 0;
+    background: #101014;
 }
 
 .sidebar_right {
@@ -107,4 +138,43 @@ a:hover {
     image-rendering: pixelated;
     image-rendering: -moz-crisp-edges;
     image-rendering: crisp-edges;
+}
+
+@media (max-width: 1000px) {
+    .layout {
+        gap: 24px;
+        margin-left: 24px;
+        margin-right: 24px;
+    }
+}
+
+@media (max-width: 700px) {
+    .layout {
+        flex-wrap: wrap;
+        margin: 32px 16px 0;
+        gap: 20px;
+    }
+
+    .sidebar_left,
+    .sidebar_right {
+        width: calc(50% - 10px);
+    }
+
+    .nav-box,
+    .socials,
+    .blog-box,
+    .status,
+    .fox,
+    .kitsuchi {
+        width: 100%;
+    }
+
+    .sidebar_right {
+        order: 1;
+    }
+
+    .main-column {
+        flex: 1 0 100%;
+        order: 2;
+    }
 }
